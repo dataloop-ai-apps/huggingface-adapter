@@ -6,7 +6,7 @@
   "description": "Llama-3.2 Vision or Vision Instruct from Hugging Face, ready for fine-tuning with LoRA. Supports multimodal vision-to-text capabilities.",
   "attributes": {
     "Provider": "Meta",
-    "Deployed By": "DDOE",
+    "Deployed By": "Dataloop",
     "License": "Llama 3.2",
     "Media Type": [
       "Image",
@@ -17,7 +17,7 @@
     "Vision": "Multimodal",
     "NLP": "Conversational",
     "Hub": [
-      "DDOE"
+      "Dataloop"
     ]
   },
   "codebase": {

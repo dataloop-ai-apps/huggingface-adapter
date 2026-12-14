@@ -6,7 +6,7 @@
     "description": "SmolLM-1-Instruct-Fine-Tune from Hugging Face, ready for fintune with QLoRA.",
     "attributes": {
       "Provider": "Hugging Face",
-      "Deployed By": "DDOE",
+      "Deployed By": "Dataloop",
       "License": "Apache 2.0",
       "Media Type": [
         "Text"
@@ -15,7 +15,7 @@
       "Gen AI": "LLM",
       "NLP": "Conversational",
       "Hub": [
-        "DDOE"
+        "Dataloop"
       ]
     },
     "codebase": {

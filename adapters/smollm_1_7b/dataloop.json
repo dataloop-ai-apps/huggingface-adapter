@@ -3,7 +3,7 @@
   "description": "Smollm 1.7b Huggingface Model",
   "attributes": {
     "Provider": "Hugging Face",
-    "Deployed By": "DDOE",
+    "Deployed By": "Dataloop",
     "License": "Apache 2.0",
     "Category": "Model",
     "NLP": "Other",
