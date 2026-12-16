@@ -103,7 +103,7 @@
                 {
                   "type": "Json",
                   "name": "filters",
-                  "description": "Dataloop Filter DQL"
+                  "description": "Filter DQL"
                 }
               ],
               "output": [
@@ -119,14 +119,14 @@
                   {
                     "type": "Model",
                     "name": "model",
-                    "description": "Dataloop Model Entity"
+                    "description": "Model Entity"
                   }
                 ],
                 "output": [
                   {
                     "type": "Model",
                     "name": "model",
-                    "description": "Dataloop Model Entity"
+                    "description": "Model Entity"
                   }
                 ],
                 "displayName": "Train A Model",
